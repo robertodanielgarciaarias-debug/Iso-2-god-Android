@@ -1,0 +1,8 @@
+{
+  "name": "Remix Iso2God",
+  "description": "Convert Xbox 360 ISO disc images into Games on Demand (GOD) containers directly on Android using zero-permission Storage Access Framework.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
